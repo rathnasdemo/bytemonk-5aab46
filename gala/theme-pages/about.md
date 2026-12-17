@@ -1,22 +1,22 @@
 ---
 schemaId: urn:gala:schema:content-frontmatter:2.0.0
-schemaVersion: "2.0.0"
-id: 00000000-0000-7000-8000-000000000011
+schemaVersion: 2.0.0
+id: 01a284f1-e975-714e-a3a9-046e33b11d17
 kind: page
 title: About
 language: en-US
 authors:
-  - 00000000-0000-7000-8000-000000000002
+- 01a284f1-e975-7522-9fca-7e3754e343ce
 tags: []
 status: published
-createdAt: "2026-09-27T00:00:00.000Z"
-publishedAt: "2026-09-27T00:00:00.000Z"
+createdAt: '2026-12-17T16:59:36.181Z'
+publishedAt: '2026-12-17T16:59:36.181Z'
 slug: about
 redirects: []
 extensions: {}
 ---
 
-PLACEHOLDER-SITE-TITLE is written by PLACEHOLDER-AUTHOR-NAME.
+ByteMonk is written by ByteMonk.
 
 It is created and published with Galascribe, while its Markdown content and
 publication settings remain in this repository.
